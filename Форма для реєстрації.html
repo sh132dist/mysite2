@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Реєстрація</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+margin: 0;
+background-color: #f4f4f4;
+}
+
+.form-container {
+background-color: #f5a071; /* Персиково-помаранчевий фон */
+width: 340px;
+padding: 25px 35px;
+box-sizing: border-box;
+border: 1px solid #d98a5f;
+}
+
+h2 {
+color: #2f5597; /* Синій колір тексту */
+text-align: center;
+font-size: 16px;
+margin-top: 0;
+margin-bottom: 20px;
+}
+
+label {
+display: block;
+color: #2f5597;
+font-weight: bold;
+font-size: 14px;
+margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+width: 100%;
+padding: 10px 12px;
+margin-bottom: 18px;
+background-color: #0095d9; /* Яскраво-блакитний фон полів */
+border: 1px solid #0077b3;
+border-radius: 6px;
+color: #ffffff;
+font-size: 13px;
+box-sizing: border-box;
+outline: none;
+}
+
+/* Колір тексту підказки (placeholder) */
+::placeholder {
+color: #e0f4ff;
+opacity: 1;
+}
+
+.button-wrapper {
+text-align: center;
+margin-top: 10px;
+}
+
+button {
+background-color: #0095d9;
+color: #ffffff;
+border: 1px solid #0077b3;
+border-radius: 5px;
+padding: 8px 24px;
+font-size: 14px;
+font-weight: bold;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #007eb8;
+}
+</style>
+</head>
+<body>
+
+<div class="form-container">
+<h2>Створити новий обліковий запис</h2>
+<form action="#" method="post">
+<label for="login">Логін</label>
+<input type="text" id="login" name="login" placeholder="Логін" required>
+
+<label for="email">Електронна скринька</label>
+<input type="email" id="email" name="email" placeholder="Електронна скринька" required>
+
+<label for="password">Пароль</label>
+<input type="password" id="password" name="password" placeholder="Пароль" required>
+
+<div class="button-wrapper">
+<button type="submit">Відправити</button>
+</div>
+</form>
+</div>
+
+</body>
+</html>
